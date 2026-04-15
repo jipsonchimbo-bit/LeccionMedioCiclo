@@ -14,15 +14,15 @@ public class LeccionDeMedioCiclo {
         driver1.imprimir();
 
         
-        System.out.println(" DATOS DEL VEHiCULO ");
+        System.out.println(" DATOS DEL VEHICULO ");
         vehicle1.imprimirV();
 
         
-        System.out.println(" DATOS DE LA RUTA ");
+        System.out.println(" DATOS DE LAS RUTAS");
         ruta1.imprimirRutas();
 
         
-        System.out.println(" Total entregas del conductor: " + driver1.calcularEntregas());
+        System.out.println(" TOTAL DE ENTREGAS DEL CONDUCTOR: " + driver1.calcularEntregas());
     }
 
 }
